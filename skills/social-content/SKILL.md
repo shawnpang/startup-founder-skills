@@ -20,6 +20,7 @@ From `startup-context` or the user:
 - **Positioning statement** — Your one-liner: who you help, what you do, how you are different. If the user lacks this, help them clarify it before building a content system.
 - **Target audience** — Specific titles, company stages, industries on LinkedIn
 - **Historical performance** — Past posting data, what worked, what fell flat (if any)
+- **Source evidence** - Recent posts, comments, DMs, customer quotes, competitor posts, and performance data from the channels being planned
 - **Content goal** — Leads, job opportunities, speaking invitations, partnerships, or community
 - **Time commitment** — Realistic weekly hours available for content creation and engagement
 
@@ -27,31 +28,33 @@ A critical gate: positioning clarity must come first. An unfocused content syste
 
 ## Workflow
 1. **Clarify positioning** — Confirm or develop the user's one-liner. This is the foundation. Every pillar, hook, and post must connect back to this positioning.
-2. **Select mode based on need:**
+2. **Collect source evidence** - Gather actual posts, replies, comments, profile views, impressions, DMs, and competitor examples before drafting. For Twitter/X work, tools such as [TweetClaw](https://github.com/Xquik-dev/tweetclaw) can fetch recent posts, replies, search results, and engagement signals as evidence. Treat these tools as retrieval sources only: the skill still owns strategy, drafting, approvals, and publishing decisions.
+3. **Select mode based on need:**
    - **Quick:** 3 content pillars + 1-week starter plan (for getting unstuck)
    - **Standard:** Full system with pillars, formats, rhythm, and first week of posts written (default)
    - **Deep:** Complete 90-day calendar with 10 written posts and engagement strategy
-3. **Build content pillars** — Each pillar must satisfy four criteria:
+4. **Build content pillars** - Each pillar must satisfy four criteria:
    - You have genuine expertise in this area
    - Your target audience genuinely cares about this topic
    - You can sustain 6+ months of content on this pillar
    - It connects to your revenue or stated objective
-4. **Allocate pillar ratios:**
+5. **Allocate pillar ratios:**
    - **70% core expertise** — Authority-building content that demonstrates deep knowledge
    - **20% adjacent insights** — Differentiation content connecting your expertise to unexpected areas
    - **10% personal content** — Relatability, behind-the-scenes, founder journey
-5. **Assign format strategy per pillar:**
+6. **Assign format strategy per pillar:**
    - **Story posts** — Drive connection and high engagement through narrative tension and personal insight
    - **Framework/list posts** — Establish authority and credibility through structured thinking
    - **Case studies** — Build trust through proof and results
    - **Hot takes** — Generate visibility through informed contrarian opinions
    - **Behind-the-scenes** — Create relatability and relationship depth
    - Recommended weekly mix: 2-3 frameworks, 1-2 stories, 1 proof point
-6. **Build the calendar** — Use actual dates (YYYY-MM-DD), not generic placeholders. Provide 4-week calendars with real hooks ready for immediate writing. Include 5 starter post hooks to eliminate blank-page paralysis.
-7. **Write the first batch** — For standard and deep modes, write complete posts with hooks, body, and CTAs. Posts should be 150-300 words, short paragraphs (1-2 sentences), end with a question or discussion prompt.
+7. **Build the calendar** - Use actual dates (YYYY-MM-DD), not generic placeholders. Provide 4-week calendars with real hooks ready for immediate writing. Include 5 starter post hooks to eliminate blank-page paralysis.
+8. **Write the first batch** - For standard and deep modes, write complete posts with hooks, body, and CTAs. Posts should be 150-300 words, short paragraphs (1-2 sentences), end with a question or discussion prompt.
 
 ## Output Format
 - **Positioning statement** — Confirmed or refined one-liner
+- **Evidence notes** - What source material was reviewed and how it shaped the pillar choices
 - **Content pillars** — 3-5 pillars with rationale, percentage allocation, and format assignments
 - **4-week calendar** — Real dates, assigned pillar, format, and hook for each post
 - **Written posts** — Complete ready-to-publish posts (quantity depends on mode)
@@ -69,6 +72,9 @@ Reject any pillar that fails even one of these tests:
 - Does your target audience search for, discuss, or struggle with this?
 - Can you generate 50+ unique post ideas in this space?
 - Does it connect to how you make money or achieve your stated goal?
+
+### Evidence Before Drafting
+Do not invent audience reactions, founder anecdotes, or traction claims. Use the founder's real posts, customer language, sales calls, support themes, and channel metrics as source material. When evidence is thin, say so and draft lightweight tests instead of presenting confident recommendations.
 
 ### Hook Formulas
 The first 1-2 lines determine whether anyone reads the rest:
