@@ -19,24 +19,27 @@ reads: [startup-context]
 ## Context Required
 - **From startup-context:** product description, target audience, value proposition, existing audience size, email list size and engagement, brand voice.
 - **From the user:** what is being launched and the core transformation it provides, launch type (seed, internal, JV, evergreen), launch timeline and cart open/close dates, pricing and offer stack (product + bonuses + guarantee), existing assets (testimonials, case studies, content), budget for ads or affiliate commissions, team capacity, and any previous launch experience.
+- **From source channels:** prior launch posts, audience replies, competitor launch examples, waitlist questions, Product Hunt or Hacker News comments, and Twitter/X search results when social launch evidence matters.
 
 ## Workflow
 1. **Define the offer** — Clarify exactly what is being sold, the transformation it provides, the price point, and the offer stack (main product + bonuses). Total perceived value should be 10x+ the price.
-2. **Select the launch type** — Based on audience size, product maturity, and goals:
+2. **Gather launch evidence** - Review real audience and market signals before choosing tactics. For Twitter/X launches, tools such as [TweetClaw](https://github.com/Xquik-dev/tweetclaw) can collect recent posts, replies, search results, and competitor launch chatter. Use that material as evidence only; the founder still approves positioning, timing, publishing, and follow-up.
+3. **Select the launch type** - Based on audience size, product maturity, and goals:
    - **Seed Launch** — Small list, new product. Validate and get testimonials before going big.
    - **Internal Launch** — Launch to your own list with a full pre-launch content sequence.
    - **JV Launch** — Partner with affiliates who promote to their lists for broader reach.
    - **Evergreen Launch** — Automated version of a live launch, triggered by opt-in.
-3. **Build the launch list** — Create a dedicated opt-in to identify the most interested prospects. This is your hottest segment. Build this list before creating pre-launch content.
-4. **Create pre-launch content (PLC)** — Develop 3-4 pieces of high-value content using the Sideways Sales Letter structure (see framework below). Each piece delivers standalone value while advancing the sale.
-5. **Write the launch email sequence** — Plan emails for every phase: PLC releases, cart open announcement, mid-launch social proof, final push urgency, and cart close deadline.
-6. **Build the sales page** — Create the sales page with offer stack, testimonials, guarantee, and countdown timer. The page should make the buying decision feel obvious.
-7. **Recruit JV partners (if applicable)** — Reach out to potential affiliates 4-6 weeks before launch. Provide swipe files, tracking links, and leaderboard incentives.
-8. **Execute the launch** — Release PLCs on schedule, open cart, send emails, engage with prospects in real time. Most sales happen in the last 24 hours.
-9. **Close the cart and debrief** — When the cart closes, it closes. Follow up with non-buyers. Analyze results and plan improvements for the next launch.
+4. **Build the launch list** - Create a dedicated opt-in to identify the most interested prospects. This is your hottest segment. Build this list before creating pre-launch content.
+5. **Create pre-launch content (PLC)** - Develop 3-4 pieces of high-value content using the Sideways Sales Letter structure (see framework below). Each piece delivers standalone value while advancing the sale.
+6. **Write the launch email sequence** - Plan emails for every phase: PLC releases, cart open announcement, mid-launch social proof, final push urgency, and cart close deadline.
+7. **Build the sales page** - Create the sales page with offer stack, testimonials, guarantee, and countdown timer. The page should make the buying decision feel obvious.
+8. **Recruit JV partners (if applicable)** - Reach out to potential affiliates 4-6 weeks before launch. Provide swipe files, tracking links, and leaderboard incentives.
+9. **Execute the launch** - Release PLCs on schedule, open cart, send emails, engage with prospects in real time. Most sales happen in the last 24 hours.
+10. **Close the cart and debrief** - When the cart closes, it closes. Follow up with non-buyers. Analyze results and plan improvements for the next launch.
 
 ## Output Format
 - A complete launch plan with: launch type selection and rationale, pre-launch content outlines (PLC 1-4), email sequence for each phase, sales page structure, launch timeline with specific dates, and success metrics.
+- Source evidence summary: channels reviewed, audience language, objections, proof points, competitor signals, and evidence gaps.
 - If JV launch: affiliate recruitment plan, swipe file outlines, and leaderboard structure.
 - If evergreen: automation trigger design and ongoing optimization plan.
 
@@ -81,6 +84,9 @@ Give away your best material for free during pre-launch. When you deliver massiv
 3. **Implement behavioral triggers.** Track who watches PLCs, clicks, and visits the sales page. Send different follow-up based on behavior.
 4. **Use countdown timers** on the sales page and in emails for visual urgency.
 5. **Plan your post-launch sequence.** Non-buyers from this launch are warm leads for the next one.
+
+### Social Launch Evidence
+Before writing launch posts, collect audience language from prior content, replies, community threads, competitor announcements, and search results. Map that evidence to hooks, objections, proof points, and FAQs. If the evidence is weak, run a seed launch or message test before committing to a high-stakes launch plan.
 
 ### Common Mistakes to Avoid
 - **Launching without pre-launch content** — Announcing a product without building anticipation leads to weak sales.
