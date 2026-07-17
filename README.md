@@ -66,6 +66,7 @@ See each skill's **Related Skills** section for the full dependency map.
 | | | | |
 | **Fundraising** | | | |
 | [pitch-deck](skills/pitch-deck/) | Medium | Shawn Pang | Create or refine pitch deck content — slide-by-slide narrative, not just bullet points. Narrative and story still need your voice. |
+| [investment-readiness-review](skills/investment-readiness-review/) | Medium | [Mikko Heilimo](https://www.ddscore.ai/) | Stress-test investment claims against available evidence, surface cross-dimension contradictions, and prepare the questions investors are likely to ask. |
 | [investor-research](skills/investor-research/) | High | Shawn Pang | Identify, qualify, and prioritize potential investors by stage, sector, check size, and portfolio fit. |
 | [data-room](skills/data-room/) | High | Shawn Pang | Prepare due diligence materials — checklists, document organization, and drafts for missing items. |
 | [fundraising-email](skills/fundraising-email/) | High | Shawn Pang | Write investor outreach — cold intros, warm follow-ups, update emails, and thank-you notes. |
@@ -185,6 +186,7 @@ You can also invoke skills directly:
 
 ### Fundraising
 - `pitch-deck` - Slide-by-slide deck content and narrative
+- `investment-readiness-review` - Claim-evidence audit and investor question preparation
 - `investor-research` - Investor targeting and qualification
 - `data-room` - Due diligence preparation
 - `fundraising-email` - Investor outreach and updates
